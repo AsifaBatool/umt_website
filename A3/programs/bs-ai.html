@@ -12,6 +12,9 @@
     <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="../index.html">UMT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
@@ -23,6 +26,13 @@
         </div>
     </nav>
     <div class="container py-5">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="../programs.html">Programs</a></li>
+                <li class="breadcrumb-item active">BS Artificial Intelligence</li>
+            </ol>
+        </nav>
+
         <h1 class="fw-bold mb-4">BS Artificial Intelligence</h1>
         <div class="row">
             <div class="col-lg-8">
@@ -41,13 +51,24 @@
                     </ul>
                 </section>
                 <section class="mb-5">
-                    <h3 class="fw-bold">Key Subjects</h3>
-                    <ul>
-                        <li>Neural Networks</li>
-                        <li>Natural Language Processing</li>
-                        <li>Robotics</li>
-                        <li>Knowledge Representation</li>
-                    </ul>
+                    <h3 class="fw-bold">Key Subjects / Courses</h3>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Name</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>AI101</td><td>Neural Networks</td></tr>
+                                <tr><td>AI201</td><td>Natural Language Processing</td></tr>
+                                <tr><td>AI301</td><td>Robotics</td></tr>
+                                <tr><td>AI401</td><td>Knowledge Representation</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                        
                 </section>
             </div>
         </div>

@@ -12,6 +12,9 @@
     <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="../index.html">UMT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
@@ -50,13 +53,24 @@
                 </section>
                 <section class="mb-5">
                     <h3 class="fw-bold">Key Subjects / Courses</h3>
-                    <ul>
-                        <li>Introduction to Data Science</li>
-                        <li>Probability and Statistics</li>
-                        <li>Machine Learning</li>
-                        <li>Big Data Analytics</li>
-                        <li>Data Visualization</li>
-                    </ul>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Name</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>DS101</td><td>Introduction to Data Science</td></tr>
+                                <tr><td>DS201</td><td>Probability and Statistics</td></tr>
+                                <tr><td>DS301</td><td>Data Structures & Algorithms</td></tr>
+                                <tr><td>DS401</td><td>Machine Learning</td></tr>
+                                <tr><td>DS501</td><td>Big Data Analytics</td></tr>
+                                <tr><td>DS601</td><td>Data Visualization</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </section>
             </div>
         </div>
